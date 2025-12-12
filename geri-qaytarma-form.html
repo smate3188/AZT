@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nomixaz | Geri Qaytarma Formu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cart-bg">
+
+<header>
+  <div class="logo">
+    <img src="logo.jpeg">
+    <span>Nomix</span>
+  </div>
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Ana səhifə</a></li>
+      <li><a href="geri-qaytarma.html">Geri qaytarma</a></li>
+      <li><a href="elaqe.html">Əlaqə</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="popup-content" style="margin:40px auto; max-width:450px;">
+  <h3>📄 Geri Qaytarma Müraciəti</h3>
+
+  <input type="text" placeholder="Ad Soyad">
+  <input type="tel" placeholder="Telefon">
+  <input type="email" placeholder="Email">
+
+  <hr>
+
+  <input type="text" placeholder="Məhsulun adı">
+  <input type="text" placeholder="Sifariş nömrəsi">
+
+  <select>
+    <option>Ödəniş üsulu seç</option>
+    <option>Kartla</option>
+    <option>Qapıda nağd</option>
+  </select>
+
+  <textarea placeholder="Geri qaytarma səbəbi"></textarea>
+
+  <h4>📍 Məhsul haradan götürülsün?</h4>
+  <input type="text" placeholder="Şəhər">
+  <input type="text" placeholder="Küçə / bina / mənzil">
+
+  <button class="confirm-order" onclick="submitReturn()">✅ Müraciəti göndər</button>
+  <a href="geri-qaytarma.html">
+    <button class="close-popup">⬅ Geri qayıt</button>
+  </a>
+</div>
+
+<script>
+function submitReturn() {
+  alert("✅ Geri qaytarma müraciətiniz uğurla göndərildi!");
+  window.location.href = "index.html";
+}
+</script>
+<!-- ✅ Toast -->
+<div id="toast" class="toast">
+  <span id="toastText">Məhsul səbətə əlavə edildi ✅</span>
+</div>
+<div id="toast" class="toast">
+  <span id="toastText"></span>
+</div>
+<script src="auth.js"></script>
+</body>
+</html>
